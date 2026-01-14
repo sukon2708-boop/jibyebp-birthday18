@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>美好回忆</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="shell center">
+      <h1>美好回忆</h1>
+      <p class="subtle">点击图片可放大查看</p>
+
+      <div class="gallery" id="gallery"></div>
+
+      <div style="margin-top:18px;">
+        <a class="btn secondary" href="menu.html">返回</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal center">
+      <img id="bigImg" alt="memory" style="width:100%; border-radius:18px; box-shadow: var(--shadow-soft);" />
+      <div class="row">
+        <button class="btn" id="closeModalBtn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/memories.js"></script>
+  
+</body>
+</html>

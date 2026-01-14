@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>写给你的话</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="shell center">
+      <h1>写给你的话</h1>
+      <div class="big-card">
+        <p class="subtle">点击信封图片即可阅读</p>
+
+        <img
+  src="assets/lettercover.png"
+  alt="letter"
+  id="openLetter"
+  class="letter-img"
+/>
+<div class="btn-group">
+  <button class="btn" id="readBtn">阅读信件</button>
+  <a class="btn secondary" href="menu.html">返回</a>
+</div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <h3>写给你的话 💌</h3>
+      <p id="letterText"></p>
+      <div class="row">
+        <button class="btn" id="closeModalBtn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/letter.js"></script>
+  
+</body>
+</html>

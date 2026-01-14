@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>拼图游戏</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="shell center">
+      <h1>拼图游戏</h1>
+      <p class="subtle">点击第一个拼图块，再点击第二个即可交换位置</p>
+
+      <div class="canvas-wrap">
+        <canvas id="puzzle" width="600" height="600"></canvas>
+      </div>
+
+      <div style="margin-top:14px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+        <button class="btn" id="shuffleBtn">重新打乱</button>
+        <button class="btn secondary" id="showHintBtn">查看完整图片</button>
+        <a class="btn secondary" href="menu.html">返回</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal center">
+      <h3>完整图片（提示）</h3>
+      <img src="assets/puzzle.jpg" alt="hint" style="width:100%; border-radius:18px;" />
+      <div class="row">
+        <button class="btn" id="closeModalBtn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/jigsaw.js"></script>
+  
+</body>
+</html>

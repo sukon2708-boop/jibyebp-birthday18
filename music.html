@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>为你准备的歌曲</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="shell center">
+      <h1>为你准备的歌曲 </h1>
+       <h3>风月吻眉梢</h3>
+      
+      <div class="big-card">
+
+        <!-- แผ่นเสียง -->
+        <div class="vinyl-wrap">
+          <img src="assets/vinyl.png" class="vinyl" id="vinyl">
+        </div>
+
+        <!-- สถานะ -->
+
+<div class="progress-box">
+  <span id="currentTime">00:00</span>
+
+  <input
+    type="range"
+    id="progress"
+    value="0"
+    min="0"
+    step="1"
+  />
+
+  <span id="duration">00:00</span>
+</div>
+
+<div class="music-controls">
+        <!-- ปุ่ม -->
+        <div style="margin-top:14px;">
+          <button class="btn" id="playBtn">▶ 播放音乐</button>
+        </div>
+
+        <audio id="music">
+          <source src="assets/song.mp3" type="audio/mpeg">
+        </audio>
+
+      </div>
+
+      <div style="margin-top:22px;">
+        <a class="btn secondary" href="menu.html">返回</a>
+      </div>
+
+    </div>
+  </div>
+  </div>
+
+  <script src="js/music.js"></script>
+ 
+</body>
+</html>

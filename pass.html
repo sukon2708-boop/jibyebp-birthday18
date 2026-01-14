@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>输入密码</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="shell">
+
+      <!-- layout ซ้ายรูป ขวาใส่รหัส -->
+      <div class="pass-layout">
+
+        <!-- ฝั่งรูป -->
+        <div class="pass-image">
+          <img src="assets/pic1.png" alt="cute gif">
+        </div>
+
+        <!-- ฝั่งใส่รหัส -->
+        <div class="pink-panel pass-box center">
+          <h2>输入密码</h2>
+          <div class="note">提示：密码是（重要的日子）</div>
+
+          <div class="digits" id="digits"></div>
+          <div class="keypad" id="keypad"></div>
+
+          <div style="margin-top:12px;">
+            <button class="btn secondary" id="clearBtn">删除</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal center">
+      <h3 id="modalTitle">再试一次</h3>
+      <p id="modalMsg">密码不正确，请再试一次哦</p>
+      <div class="row">
+        <button class="btn" id="closeModalBtn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/pass.js"></script>
+  <div class="bg-heart-layer">
+  <span>💖</span>
+  <span>💕</span>
+  <span>💘</span>
+  <span>💞</span>
+</div>
+</body>
+</html>

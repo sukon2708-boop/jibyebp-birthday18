@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>随心随机转盘</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="shell center">
+      <h1>随心随机转盘</h1>
+      <p class="subtle">点击旋转，看看会得到什么 </p>
+
+      <div class="wheel-wrap">
+        <canvas id="wheel" width="600" height="600"></canvas>
+        
+
+        <div style="margin-top:10px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+          <button class="btn" id="spinBtn">旋转转盘</button>
+          <a class="btn secondary" href="menu.html">返回</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal center">
+      <h3>转盘结果是……</h3>
+      <p id="resultText" style="font-size:18px; font-weight:800; color:#c24a6f;"></p>
+      <div class="row">
+        <button class="btn" id="closeModalBtn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/wheel.js"></script>
+  <div class="bg-heart-layer">
+  <span>💗</span>
+  <span>💖</span>
+  <span>💕</span>
+  <span>💘</span>
+  <span>💞</span>
+  <span>💓</span>
+</div>
+</body>
+</html>
